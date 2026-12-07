@@ -1,0 +1,5 @@
+.build/
+.swiftpm/
+.DS_Store
+# Personal screenshots (not for the repository)
+pics/Screenshot*
